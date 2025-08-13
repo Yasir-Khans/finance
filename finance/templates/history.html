@@ -1,0 +1,20 @@
+<table>
+    <thead>
+        <tr>
+            <th>Symbol</th>
+            <th>Shares</th>
+            <th>Price</th>
+            <th>Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for transaction in transactions %}
+        <tr>
+            <td>{{ transaction.symbol }}</td>
+            <td>{{ transaction.shares }}</td>
+            <td>${{ "%.2f"|format(transaction.price) }}</td>
+            <td>{{ transaction.transacted }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>

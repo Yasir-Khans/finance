@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+
+{% block title %}
+  Stock Quote
+{% endblock %}
+
+{% block body %}
+    <p> Company Name</p> {{stock.name}}
+    <p>Stock Symbol</p> {{stock.symbol}}
+    <p>Stock Price</p> {{stock.price | usd}}
+    <br>
+{% endblock %}
+
